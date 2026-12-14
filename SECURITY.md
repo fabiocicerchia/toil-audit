@@ -7,7 +7,7 @@
 | latest   | ✅        |
 | < latest | ❌        |
 
-Only the latest release of `fabiocicerchia-toil-audit` receives security fixes.
+Only the latest release of `toil-audit` receives security fixes.
 
 ## Reporting a vulnerability
 
